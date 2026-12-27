@@ -1,0 +1,8 @@
+[submodule "relay"]
+	path = relay
+	url = https://github.com/bizshuk/relay.git
+	branch = master
+[submodule "profile"]
+	path = profile
+	url = https://github.com/BizShuk/profile.git
+	branch = master

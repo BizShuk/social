@@ -2,15 +2,19 @@
 	path = relay
 	url = https://github.com/bizshuk/relay.git
 	branch = master
+	ignore = all
 [submodule "profile"]
 	path = profile
 	url = https://github.com/BizShuk/profile.git
 	branch = master
+	ignore = all
 [submodule "fun"]
 	path = fun
 	url = https://github.com/bizshuk/fun.git
 	branch = master
+	ignore = all
 [submodule "platform-crawler"]
 	path = platform-crawler
 	url = https://github.com/bizshuk/platform-crawler.git
 	branch = master
+	ignore = all

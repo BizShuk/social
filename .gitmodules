@@ -10,3 +10,7 @@
 	path = fun
 	url = https://github.com/bizshuk/fun.git
 	branch = master
+[submodule "platform-crawler"]
+	path = platform-crawler
+	url = https://github.com/bizshuk/platform-crawler.git
+	branch = master

@@ -18,3 +18,8 @@
 	url = https://github.com/bizshuk/platform-crawler.git
 	branch = master
 	ignore = all
+[submodule "chat-message"]
+	path = chat-message
+	url = https://github.com/bizshuk/chat-message.git
+	branch = master
+	ignore = all

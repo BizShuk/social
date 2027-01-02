@@ -1,0 +1,45 @@
+# TODO
+
+## @shukextro — Surfing Positioning & Funnel
+
+- [ ] [P0] [strategy] 定義 `@shukextro` 的衝浪變現與轉換目標
+    - 決策: 明確選出主力轉換方向 (`海外衝浪團`, `教學 / 動作分析`, 或 `衝浪社群交流`); Citywave 僅作低門檻導流漏斗, 不作主力利潤商品.
+    - 決策: 確認未來 3 個月素材續航; 若衝浪影片量不足, 評估放寬為 `衝浪 + 滑雪 (板類運動)`.
+- [ ] [P0] [research] 確認 TRIFECTA Singapore 帶場條款與包槽報價
+    - 聯繫 `events@trifectasingapore.com` 或查閱場館條款, 確認是否允許第三方收費教學與團體包槽實際費用.
+- [ ] [P1] [docs] 在 `profile/profiles/shukextro/` 建立品牌與定位檔
+    - 依 `profile/README.md` 結構補齊 `profile.md`, `persona.md`, `audience.md`, 作為後續文案, 腳本與封面風格依據.
+
+## @shukextro — IG Profile Fixes (現況 23/100)
+
+- [ ] [P0] [profile] 上傳大頭貼並補齊 `Name` 與 `bio`
+    - 大頭貼: 替換預設灰色剪影, 讓臉部或衝浪主體清楚填滿約 60% 圓框 (40px 縮圖仍可辨識).
+    - `Name` (上限 30 字): 採 `名稱 | 搜尋關鍵字` 格式 (如衝浪教學 / 衝浪團 / 新加坡衝浪).
+    - `bio` (上限 150 字): 第 1 行寫給誰與能獲得什麼, 後段放一個具體證明或明確邀約.
+    - 連結: 放單一目的地連結, 直接對應 bio 承諾 (不要放多選單 link tree).
+- [ ] [P0] [profile] 在 IG App 確認專業帳號 `category` 與聯絡按鈕 (桌面網頁未顯示)
+- [ ] [P1] [profile] 整理版面 Grid 與舊貼文
+    - 典藏與衝浪定位衝突或版面破損的貼文: `DhQHDZAGvpM` (妝前乳實測), `DhRZdL2mHEI` (縮圖左側裁切的語錄圖).
+    - 評估是否保留或典藏 `Dhkmh6QGp49` (HipHop) 與 `DhiIc8dml3a` (Funan Mall).
+- [ ] [P1] [profile] 建立 4~6 個焦點動態 (Highlights) 與置頂 3 篇
+    - Highlights 依訪客問題命名 (例如: `衝浪實況`, `海外浪旅`, `常見問題`, `關於我`), 封面風格統一.
+    - 置頂 3 篇分工: 最佳成果證明 / 最清楚的邀約說明 / 個人介紹.
+
+## @shukextro — Content & Baseline
+
+- [ ] [P1] [content] 盤點現有衝浪影片素材並建立 Reels 節奏
+    - 列出可用的 Citywave 與海浪 / 滑雪素材支數, 排出穩定發佈頻率 (持續優先於爆量).
+    - 每支 Reel 必備: 前 3 秒畫面/文字 hook, 可轉傳 (`sends`) 的切角, 自訂封面圖 (<= 4 字標題, 避免首幀截圖).
+    - 維持限時動態 (Stories) 互動習慣 (投票 / 問答 / 近期動態).
+- [ ] [P1] [analytics] 記錄 `Dhp3BLsBtov` (2027-01-01 Citywave Reel) 原生 Insights 基準線
+    - 在 IG App 截圖保存: 觀看次數, 3 秒留存, 平均觀看時間, 非粉絲觸及佔比, sends 與新增追蹤, 避免未來盲猜.
+
+## Relay Tooling
+
+- [ ] [P1] [fix] 確認 `2027-01-01` Citywave Reel (`578742ab...`) 與 Story (`a35b0a5f...`) 為何未回寫 `permalink` 與 `metrics`
+    - 執行 `relay sync instagram` 並檢查 sync 邏輯是否漏抓 video / story insights.
+- [ ] [P2] [fix] 修復 `relay fetch instagram profile shukextro` 空名稱/空 bio 解析失敗
+    - 現行 error: `unrecognized description "0 Followers, 0 Following, 5 Posts - @shukextro on Instagram: \"\""`.
+- [ ] [P2] [chore] (選配) 若需同步發佈到 TikTok / YouTube, 重新授權 `relay auth login --platform tiktok` 與 `relay auth login --platform youtube` (目前兩者皆 `invalid`).
+
+## Archive
